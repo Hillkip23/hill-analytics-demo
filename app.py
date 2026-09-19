@@ -27,12 +27,12 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-NAVY = "#102A43"
+NAVY = "#316EA8"
 BLUE = "#2F80ED"
-GOLD = "#C99A3E"
+GOLD = "#CE9219"
 BG = "#F5F7FA"
 TEXT = "#1A202C"
-GREEN = "#1B8A5A"
+GREEN = "#0FAA67"
 RED = "#C0392B"
 MUTED = "#64748B"
 BASE_DIR = Path(__file__).resolve().parent
