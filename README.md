@@ -1,4 +1,4 @@
-Metropol Analytics Dashboard
+Hill Analytics Dashboard
 A Streamlit prototype for integrated credit-risk intelligence, portfolio monitoring, collections prioritization, data-quality controls, policy retrieval, alternative-data scenarios, and graph-based fraud/identity review.
 Prototype and synthetic-data notice: This application uses synthetic demonstration records and illustrative assumptions. It is not a production credit-decisioning, consumer-scoring, collections-decision, or fraud-adjudication system.
 Included modules
